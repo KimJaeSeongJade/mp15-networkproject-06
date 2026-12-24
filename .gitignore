@@ -136,3 +136,16 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# 외부 에셋 (유료 에셋 재배포 방지. 팀원마다 직접 받아 넣는다)
+/[Aa]ssets/ThirdParty/
+/[Aa]ssets/ThirdParty.meta
+
+# 비밀 정보
+.env
+*.keystore
+*.jks
+
+# Claude Code 개인 설정, Python 캐시
+.claude/settings.local.json
+__pycache__/
