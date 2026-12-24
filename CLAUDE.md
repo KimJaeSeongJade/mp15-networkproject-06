@@ -22,7 +22,7 @@
 | 렌더 파이프라인 | URP |
 | 입력 시스템 | Input System |
 | 네트워크 | Netcode for GameObjects (방장 PC가 호스트=서버). 판정은 호스트, 이동만 본인 |
-| 주요 패키지 | Netcode for GameObjects, Input System |
+| 주요 패키지 | Netcode for GameObjects 2.14.0, Input System, Multiplayer Play Mode (한 PC에서 여러 명 테스트), Pipeline (unity CLI 연결) |
 | 콘텐츠 루트 | `Assets/` |
 | 스크립트 폴더 | `<콘텐츠 루트>Scripts/` |
 | Unity 연동 도구 | unity CLI |
