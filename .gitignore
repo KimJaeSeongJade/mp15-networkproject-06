@@ -138,8 +138,8 @@ crashlytics-build.properties
 /[Aa]ssets/[Ss]ceneDependencyCache*
 
 # 외부 에셋 (유료 에셋 재배포 방지. 팀원마다 직접 받아 넣는다)
-/[Aa]ssets/ThirdParty/
-/[Aa]ssets/ThirdParty.meta
+/[Aa]ssets/ThirdParty/*
+!/[Aa]ssets/ThirdParty/.gitkeep
 
 # 비밀 정보
 .env
