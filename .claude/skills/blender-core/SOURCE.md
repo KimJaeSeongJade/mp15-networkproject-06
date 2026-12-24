@@ -1,0 +1,1 @@
+출처: https://github.com/EL4CTEO/blender-skills (commit 164b01d, v2.1.1, MIT). 6개만 가져옴: core, export-pipelines, game-optimization, animation, character-rigging, asset-qa. 변경: agents/ 폴더 삭제, SKILL.md 명령 경로를 .claude/skills/ 기준으로 수정.
