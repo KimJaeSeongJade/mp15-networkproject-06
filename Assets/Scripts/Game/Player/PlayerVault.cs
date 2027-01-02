@@ -3,6 +3,7 @@ using UnityEngine;
 
 /// <summary>
 /// 담 앞에서 스페이스를 누르면 반대쪽으로 넘어간다. 움직임은 본인 PC가 정하고, 넘는 중인지는 모두에게 알린다.
+/// 모션은 PlayerMotion이 튼다.
 /// </summary>
 [RequireComponent(typeof(CharacterController), typeof(PlayerInputHandler), typeof(PlayerHitState))]
 public class PlayerVault : NetworkBehaviour
@@ -13,11 +14,7 @@ public class PlayerVault : NetworkBehaviour
     private const float CheckHeight = 0.7f;
     // 내린 뒤 담과 띄우는 틈 (m)
     private const float LandingGap = 0.1f;
-    // 원래 동작으로 섞이는 시간 (초)
-    private const float BlendTime = 0.1f;
 
-    private static readonly int VaultMotion = Animator.StringToHash("InGame_Vault");
-    private static readonly int IdleMotion = Animator.StringToHash("InGame_Idle");
     private static readonly RaycastHit[] _hits = new RaycastHit[16];
     private static readonly Collider[] _overlaps = new Collider[16];
 
@@ -33,7 +30,7 @@ public class PlayerVault : NetworkBehaviour
     private Vector3 _end;
     private float _elapsed; // 넘기 시작한 뒤 지난 시간 (초)
 
-    /// <summary>담을 넘는 중이면 true. 이동, 공격, 스킬을 막을 때 읽는다.</summary>
+    /// <summary>담을 넘는 중이면 true. 이동, 공격, 스킬을 막을 때와 모션을 고를 때 읽는다.</summary>
     public bool IsVaulting => _isVaulting.Value;
 
     private void Awake()
@@ -45,13 +42,11 @@ public class PlayerVault : NetworkBehaviour
 
     public override void OnNetworkSpawn()
     {
-        _isVaulting.OnValueChanged += PlayMotion;
         if (IsOwner) _inputHandler.OnVaultPressed += TryVault;
     }
 
     public override void OnNetworkDespawn()
     {
-        _isVaulting.OnValueChanged -= PlayMotion;
         if (IsOwner) _inputHandler.OnVaultPressed -= TryVault;
     }
 
@@ -66,31 +61,6 @@ public class PlayerVault : NetworkBehaviour
 
         _controller.enabled = true;
         _isVaulting.Value = false;
-    }
-
-    // 모든 PC에서 불린다. 몸이 뜨는 것은 모션 안에 들어 있다.
-    // 남의 위치는 조금 늦게 따라오므로 모션도 그만큼 늦게 튼다.
-    private async void PlayMotion(bool wasVaulting, bool isVaulting)
-    {
-        if (!IsOwner) await Awaitable.WaitForSecondsAsync(_vaultRule.RemoteMotionDelay);
-        // 기다리는 동안 그 사람이 나갔으면 그만둔다.
-        if (this == null) return;
-
-        Animator animator = GetComponentInChildren<Animator>();
-        // 담 넘기 모션이 아직 없는 캐릭터는 건너뛴다.
-        if (!animator.HasState(0, VaultMotion)) return;
-
-        animator.speed = 1f;
-        if (!isVaulting)
-        {
-            animator.CrossFadeInFixedTime(IdleMotion, BlendTime);
-            return;
-        }
-
-        // 모션 길이가 달라도 넘는 시간에 딱 맞춰 끝나게 한다.
-        animator.Play(VaultMotion, 0, 0f);
-        animator.Update(0f);
-        animator.speed = animator.GetCurrentAnimatorStateInfo(0).length / _vaultRule.Duration;
     }
 
     private void TryVault()

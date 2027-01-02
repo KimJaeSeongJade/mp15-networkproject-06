@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: CH_Glitch_Upper
+  m_Mask: 00000000010000000100000000000000000000000100000001000000010000000100000000000000000000000000000000000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 0
+  - m_Path: Glitch_Rig
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtB
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtBL
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtBR
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtF
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtFL
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtFR
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtL
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/SkirtR
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/Spine
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Charm1
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Charm1/Charm2
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/Brow.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/Brow.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/Hair
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/NapeC
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/NapeL
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Neck/Head/NapeR
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Index1.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Index1.L/Index2.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Index1.L/Index2.L/Index3.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Little1.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Little1.L/Little2.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Little1.L/Little2.L/Little3.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Middle1.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Middle1.L/Middle2.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Middle1.L/Middle2.L/Middle3.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Ring1.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Ring1.L/Ring2.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Ring1.L/Ring2.L/Ring3.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Thumb1.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Thumb1.L/Thumb2.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.L/UpperArm.L/LowerArm.L/Hand.L/Thumb1.L/Thumb2.L/Thumb3.L
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Index1.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Index1.R/Index2.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Index1.R/Index2.R/Index3.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Little1.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Little1.R/Little2.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Little1.R/Little2.R/Little3.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Middle1.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Middle1.R/Middle2.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Middle1.R/Middle2.R/Middle3.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/PaintGun
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/PaintGun/Pump
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Ring1.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Ring1.R/Ring2.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Ring1.R/Ring2.R/Ring3.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Thumb1.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Thumb1.R/Thumb2.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/Spine/Chest/Shoulder.R/UpperArm.R/LowerArm.R/Hand.R/Thumb1.R/Thumb2.R/Thumb3.R
+    m_Weight: 1
+  - m_Path: Glitch_Rig/Hips/UpperLeg.L
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/UpperLeg.L/LowerLeg.L
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/UpperLeg.L/LowerLeg.L/Foot.L
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/UpperLeg.R
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/UpperLeg.R/LowerLeg.R
+    m_Weight: 0
+  - m_Path: Glitch_Rig/Hips/UpperLeg.R/LowerLeg.R/Foot.R
+    m_Weight: 0
+  - m_Path: Glitch_SD_LP_Backpack
+    m_Weight: 1
+  - m_Path: Glitch_SD_LP_Body
+    m_Weight: 1
+  - m_Path: Glitch_SD_LP_Shotgun
+    m_Weight: 1
+  - m_Path: Glitch_SD_LP_ShotgunPump
+    m_Weight: 1

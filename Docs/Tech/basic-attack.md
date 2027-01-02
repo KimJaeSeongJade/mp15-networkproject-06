@@ -61,4 +61,4 @@ _reloadIcon.SetActive(attack.IsReloading);
 
 ## 아직 없는 것
 - 초고압 분사 중에 발사 막기
-- 총알 색 (지금은 흰색), 발사 애니메이션과 효과음
+- 총알 색 (지금은 흰색), 발사 효과음

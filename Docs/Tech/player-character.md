@@ -22,9 +22,9 @@ float speed = GetComponent<PlayerCharacter>().Data.MoveSpeed;
 
 ## 지킬 것
 - `PlayerCharacter`의 Characters와 Model Prefabs는 `CharacterType` 순서(블레이즈, 닥터 스플래시, 헥스, 글리치)로 넣는다.
-- 새 모델이 오면 Model Prefabs만 갈아 끼운다. 캐릭터 프리팹의 크기는 1로 두고, 게임에서 보이는 크기는 `Player.prefab`의 `Model` Scale로 정한다.
+- 새 모델이 오면 Model Prefabs를 갈아 끼우고, 컨트롤러에 상체 레이어를 넣는다 ([모션](player-motion.md)). 캐릭터 프리팹의 크기는 1로 두고, 게임에서 보이는 크기는 `Player.prefab`의 `Model` Scale로 정한다.
 - 모델은 프리팹에 없고 생길 때 끼워진다. 모델 안을 찾는 코드는 `Awake`에서 찾지 않는다.
 - 대기실을 거치지 않은 테스트 씬에서는 블레이즈로 나온다.
 
 ## 아직 없는 것
-달리기·발사·기절 애니메이션 연결, 스킬, 캐릭터 키에 맞춘 머리 위 닉네임 높이
+스킬, 캐릭터 키에 맞춘 머리 위 닉네임 높이
